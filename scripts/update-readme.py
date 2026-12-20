@@ -7,14 +7,12 @@ import sys
 PRODUCTS = (
     ("Creatora OBS Companion", "companion-v"),
     ("CreatoraWave", "wave-v"),
-    ("CreatoraPokeOverlay", "pokeoverlay-"),
+    ("CreatoraPokeOverlay", "pokeoverlay-v"),
 )
 
 
 def version_key(release, prefix):
     tag = release["tag_name"].removeprefix(prefix)
-    if prefix == "pokeoverlay-":
-        return release["published_at"]
     return tuple(map(int, tag.split(".")))
 
 
@@ -27,11 +25,12 @@ def downloadable(asset, prefix):
 def render(releases):
     lines = ["# Creatora releases", "", "Download the latest stable versions of Creatora desktop tools.", ""]
     for title, prefix in PRODUCTS:
+        version_pattern = r"\d+\.\d+\.\d+\.\d+" if prefix == "pokeoverlay-v" else r"\d+\.\d+\.\d+"
         candidates = [
             release for release in releases
             if release["tag_name"].startswith(prefix)
             and not release["draft"] and not release["prerelease"]
-            and (prefix == "pokeoverlay-" or re.fullmatch(r"\d+\.\d+\.\d+", release["tag_name"][len(prefix):]))
+            and re.fullmatch(version_pattern, release["tag_name"][len(prefix):])
             and any(downloadable(asset, prefix) for asset in release["assets"])
         ]
         lines.extend([f"## {title}", ""])
@@ -39,7 +38,10 @@ def render(releases):
             lines.extend(["No release published yet.", ""])
             continue
         latest = max(candidates, key=lambda release: version_key(release, prefix))
-        lines.extend([f"[{latest['name']}]({latest['html_url']})", ""])
+        name = latest["name"]
+        if prefix == "pokeoverlay-v":
+            name = f"{title} v{latest['tag_name'][len(prefix):]}"
+        lines.extend([f"[{name}]({latest['html_url']})", ""])
         for asset in sorted(latest["assets"], key=lambda asset: asset["name"]):
             if downloadable(asset, prefix):
                 lines.append(f"- [{asset['name']}]({asset['browser_download_url']})")

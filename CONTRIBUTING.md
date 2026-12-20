@@ -8,6 +8,6 @@ Create a fine-grained GitHub token with **Contents: read and write** permission 
 
 - Companion: publishes the original version tag in its source repository, then mirrors it as `companion-vX.Y.Z` (stable) or `companion-tX.Y.Z` (prerelease). The central release contains the ZIP packages; SHA-256 sidecars remain in the Companion source repository.
 - CreatoraWave: publishes `vX.Y.Z` to its own GitHub repository and Forgejo, and mirrors the installer and standalone executable as `wave-vX.Y.Z` here. Its updater filters on this tag prefix and verifies the GitHub SHA-256 digest.
-- CreatoraPokeOverlay: publishes `pokeoverlay-<commit SHA>` to its [own GitHub repository](https://github.com/Creatora-org/CreatoraPokeOverlay) and here on each update to main and on manual workflow runs.
+- CreatoraPokeOverlay: publishes a four-part version tag `vX.Y.Z.W` to its [own GitHub repository](https://github.com/Creatora-org/CreatoraPokeOverlay) and mirrors it here as `pokeoverlay-vX.Y.Z.W`. Explicit version tags are supported; untagged updates to main derive the next revision from the most recent reachable version tag.
 
 The catalog updates upon publication and also on a schedule. It can be refreshed manually under Actions → Update download catalog.
