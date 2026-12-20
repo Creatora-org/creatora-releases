@@ -12,10 +12,10 @@ Download the latest stable versions of Creatora desktop tools.
 
 ## CreatoraWave
 
-[CreatoraWave v26.12.1](https://github.com/Creatora-org/creatora-releases/releases/tag/wave-v26.12.1)
+[CreatoraWave v26.12.2](https://github.com/Creatora-org/creatora-releases/releases/tag/wave-v26.12.2)
 
-- [CreatoraWave-Setup-v26.12.1.exe](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.1/CreatoraWave-Setup-v26.12.1.exe)
-- [CreatoraWave-v26.12.1-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.1/CreatoraWave-v26.12.1-win-x64.exe)
+- [CreatoraWave-Setup-v26.12.2.exe](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.2/CreatoraWave-Setup-v26.12.2.exe)
+- [CreatoraWave-v26.12.2-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.2/CreatoraWave-v26.12.2-win-x64.exe)
 
 ## CreatoraPokeOverlay
 
