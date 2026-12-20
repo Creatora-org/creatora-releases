@@ -7,7 +7,7 @@ import sys
 PRODUCTS = (
     ("Creatora OBS Companion", "companion-v"),
     ("CreatoraWave", "wave-v"),
-    ("PokeOverlay", "pokeoverlay-"),
+    ("CreatoraPokeOverlay", "pokeoverlay-"),
 )
 
 
