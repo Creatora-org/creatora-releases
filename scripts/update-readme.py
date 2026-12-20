@@ -25,7 +25,7 @@ def downloadable(asset, prefix):
 def render(releases):
     lines = ["# Creatora releases", "", "Download the latest stable versions of Creatora desktop tools.", ""]
     for title, prefix in PRODUCTS:
-        version_pattern = r"\d+\.\d+\.\d+\.\d+" if prefix == "pokeoverlay-v" else r"\d+\.\d+\.\d+"
+        version_pattern = r"(?:[0-9]{2}\.(?:0[1-9]|1[0-2])\.[1-9][0-9]*|\d+\.\d+\.\d+\.\d+)" if prefix == "pokeoverlay-v" else r"\d+\.\d+\.\d+"
         candidates = [
             release for release in releases
             if release["tag_name"].startswith(prefix)
