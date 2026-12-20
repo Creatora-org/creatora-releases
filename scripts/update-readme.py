@@ -18,6 +18,12 @@ def version_key(release, prefix):
     return tuple(map(int, tag.split(".")))
 
 
+def downloadable(asset, prefix):
+    return asset["state"] == "uploaded" and (
+        prefix != "companion-v" or asset["name"].endswith(".zip")
+    )
+
+
 def render(releases):
     lines = ["# Creatora releases", "", "Download the latest stable versions of Creatora desktop tools.", ""]
     for title, prefix in PRODUCTS:
@@ -26,7 +32,7 @@ def render(releases):
             if release["tag_name"].startswith(prefix)
             and not release["draft"] and not release["prerelease"]
             and (prefix == "pokeoverlay-" or re.fullmatch(r"\d+\.\d+\.\d+", release["tag_name"][len(prefix):]))
-            and any(asset["state"] == "uploaded" for asset in release["assets"])
+            and any(downloadable(asset, prefix) for asset in release["assets"])
         ]
         lines.extend([f"## {title}", ""])
         if not candidates:
@@ -35,7 +41,7 @@ def render(releases):
         latest = max(candidates, key=lambda release: version_key(release, prefix))
         lines.extend([f"[{latest['name']}]({latest['html_url']})", ""])
         for asset in sorted(latest["assets"], key=lambda asset: asset["name"]):
-            if asset["state"] == "uploaded":
+            if downloadable(asset, prefix):
                 lines.append(f"- [{asset['name']}]({asset['browser_download_url']})")
         lines.append("")
     lines.append("[All releases, including test builds](https://github.com/Creatora-org/creatora-releases/releases)")
