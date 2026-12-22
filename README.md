@@ -22,9 +22,8 @@ Download the latest stable versions of Creatora desktop tools.
 
 ## CreatoraPokeOverlay
 
-[CreatoraPokeOverlay v26.12.13](https://github.com/Creatora-org/creatora-releases/releases/tag/pokeoverlay-v26.12.13)
+[CreatoraPokeOverlay v26.12.15](https://github.com/Creatora-org/creatora-releases/releases/tag/pokeoverlay-v26.12.15)
 
-- [PokemonOverlayServer.exe](https://github.com/Creatora-org/creatora-releases/releases/download/pokeoverlay-v26.12.13/PokemonOverlayServer.exe)
-- [pokemon-stream-overlay.zip](https://github.com/Creatora-org/creatora-releases/releases/download/pokeoverlay-v26.12.13/pokemon-stream-overlay.zip)
+- [pokemon-stream-overlay.zip](https://github.com/Creatora-org/creatora-releases/releases/download/pokeoverlay-v26.12.15/pokemon-stream-overlay.zip)
 
 [All releases, including test builds](https://github.com/Creatora-org/creatora-releases/releases)
