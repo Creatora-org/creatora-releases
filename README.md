@@ -4,11 +4,11 @@ Download the latest stable versions of Creatora desktop tools.
 
 ## Creatora OBS Companion
 
-[Creatora OBS Companion v26.12.15](https://github.com/Creatora-org/creatora-releases/releases/tag/companion-v26.12.15)
+[Creatora OBS Companion v26.12.16](https://github.com/Creatora-org/creatora-releases/releases/tag/companion-v26.12.16)
 
-- [creatora-obs-companion-v26.12.15-obs32.1.2-win64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/companion-v26.12.15/creatora-obs-companion-v26.12.15-obs32.1.2-win64.zip)
-- [creatora-obs-companion-v26.12.15-obs32.2.2-win64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/companion-v26.12.15/creatora-obs-companion-v26.12.15-obs32.2.2-win64.zip)
-- [creatora-obs-companion-v26.12.15-obs33.0.1-win64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/companion-v26.12.15/creatora-obs-companion-v26.12.15-obs33.0.1-win64.zip)
+- [creatora-obs-companion-v26.12.16-obs32.1-win64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/companion-v26.12.16/creatora-obs-companion-v26.12.16-obs32.1-win64.zip)
+- [creatora-obs-companion-v26.12.16-obs32.2-win64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/companion-v26.12.16/creatora-obs-companion-v26.12.16-obs32.2-win64.zip)
+- [creatora-obs-companion-v26.12.16-obs33.0-win64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/companion-v26.12.16/creatora-obs-companion-v26.12.16-obs33.0-win64.zip)
 
 ## CreatoraWave
 
