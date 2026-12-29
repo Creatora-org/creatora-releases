@@ -8,6 +8,7 @@ PRODUCTS = (
     ("Creatora OBS Companion", "companion-v"),
     ("CreatoraWave", "wave-v"),
     ("CreatoraPokeOverlay", "pokeoverlay-v"),
+    ("NeonPath", "neonpath-v"),
 )
 
 
