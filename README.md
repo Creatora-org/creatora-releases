@@ -26,4 +26,13 @@ Download the latest stable versions of Creatora desktop tools.
 
 - [pokemon-stream-overlay.zip](https://github.com/Creatora-org/creatora-releases/releases/download/pokeoverlay-v26.12.15/pokemon-stream-overlay.zip)
 
+## NeonPath
+
+[NeonPath v26.12.1](https://github.com/Creatora-org/creatora-releases/releases/tag/neonpath-v26.12.1)
+
+- [NeonPath-Setup-v26.12.1-osx-arm64.pkg](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v26.12.1/NeonPath-Setup-v26.12.1-osx-arm64.pkg)
+- [NeonPath-Setup-v26.12.1-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v26.12.1/NeonPath-Setup-v26.12.1-win-x64.exe)
+- [NeonPath-v26.12.1-osx-arm64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v26.12.1/NeonPath-v26.12.1-osx-arm64.zip)
+- [NeonPath-v26.12.1-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v26.12.1/NeonPath-v26.12.1-win-x64.exe)
+
 [All releases, including test builds](https://github.com/Creatora-org/creatora-releases/releases)
