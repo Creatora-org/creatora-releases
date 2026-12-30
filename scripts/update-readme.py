@@ -8,7 +8,7 @@ PRODUCTS = (
     ("Creatora OBS Companion", "companion-v"),
     ("CreatoraWave", "wave-v"),
     ("CreatoraPokeOverlay", "pokeoverlay-v"),
-    ("NeonPath", "neonpath-v"),
+    ("Creatora NeonPath", "neonpath-v"),
 )
 
 
@@ -34,13 +34,15 @@ def render(releases):
             and re.fullmatch(version_pattern, release["tag_name"][len(prefix):])
             and any(downloadable(asset, prefix) for asset in release["assets"])
         ]
+        if prefix == "neonpath-v":
+            lines.extend(['<a id="neonpath"></a>', ""])
         lines.extend([f"## {title}", ""])
         if not candidates:
             lines.extend(["No release published yet.", ""])
             continue
         latest = max(candidates, key=lambda release: version_key(release, prefix))
         name = latest["name"]
-        if prefix == "pokeoverlay-v":
+        if prefix in ("pokeoverlay-v", "neonpath-v"):
             name = f"{title} v{latest['tag_name'][len(prefix):]}"
         lines.extend([f"[{name}]({latest['html_url']})", ""])
         for asset in sorted(latest["assets"], key=lambda asset: asset["name"]):
