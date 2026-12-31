@@ -12,13 +12,13 @@ Download the latest stable versions of Creatora desktop tools.
 
 ## CreatoraWave
 
-[CreatoraWave v26.12.32](https://github.com/Creatora-org/creatora-releases/releases/tag/wave-v26.12.32)
+[CreatoraWave v26.12.34](https://github.com/Creatora-org/creatora-releases/releases/tag/wave-v26.12.34)
 
-- [CreatoraWave-Setup-v26.12.32.exe](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.32/CreatoraWave-Setup-v26.12.32.exe)
-- [CreatoraWave-v26.12.32-linux-x64.tar.gz](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.32/CreatoraWave-v26.12.32-linux-x64.tar.gz)
-- [CreatoraWave-v26.12.32-osx-arm64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.32/CreatoraWave-v26.12.32-osx-arm64.zip)
-- [CreatoraWave-v26.12.32-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.32/CreatoraWave-v26.12.32-win-x64.exe)
-- [CreatoraWave-v26.12.32-win-x64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.32/CreatoraWave-v26.12.32-win-x64.zip)
+- [CreatoraWave-Setup-v26.12.34.exe](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.34/CreatoraWave-Setup-v26.12.34.exe)
+- [CreatoraWave-v26.12.34-linux-x64.tar.gz](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.34/CreatoraWave-v26.12.34-linux-x64.tar.gz)
+- [CreatoraWave-v26.12.34-osx-arm64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.34/CreatoraWave-v26.12.34-osx-arm64.zip)
+- [CreatoraWave-v26.12.34-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.34/CreatoraWave-v26.12.34-win-x64.exe)
+- [CreatoraWave-v26.12.34-win-x64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/wave-v26.12.34/CreatoraWave-v26.12.34-win-x64.zip)
 
 ## CreatoraPokeOverlay
 
