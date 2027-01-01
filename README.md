@@ -30,11 +30,11 @@ Download the latest stable versions of Creatora desktop tools.
 
 ## Creatora NeonPath
 
-[Creatora NeonPath v27.01.1](https://github.com/Creatora-org/creatora-releases/releases/tag/neonpath-v27.01.1)
+[Creatora NeonPath v27.01.2](https://github.com/Creatora-org/creatora-releases/releases/tag/neonpath-v27.01.2)
 
-- [NeonPath-Setup-v27.01.1-osx-arm64.pkg](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v27.01.1/NeonPath-Setup-v27.01.1-osx-arm64.pkg)
-- [NeonPath-Setup-v27.01.1-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v27.01.1/NeonPath-Setup-v27.01.1-win-x64.exe)
-- [NeonPath-v27.01.1-osx-arm64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v27.01.1/NeonPath-v27.01.1-osx-arm64.zip)
-- [NeonPath-v27.01.1-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v27.01.1/NeonPath-v27.01.1-win-x64.exe)
+- [NeonPath-Setup-v27.01.2-osx-arm64.pkg](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v27.01.2/NeonPath-Setup-v27.01.2-osx-arm64.pkg)
+- [NeonPath-Setup-v27.01.2-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v27.01.2/NeonPath-Setup-v27.01.2-win-x64.exe)
+- [NeonPath-v27.01.2-osx-arm64.zip](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v27.01.2/NeonPath-v27.01.2-osx-arm64.zip)
+- [NeonPath-v27.01.2-win-x64.exe](https://github.com/Creatora-org/creatora-releases/releases/download/neonpath-v27.01.2/NeonPath-v27.01.2-win-x64.exe)
 
 [All releases, including test builds](https://github.com/Creatora-org/creatora-releases/releases)
